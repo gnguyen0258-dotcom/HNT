@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hoàng Ngọc Thảo - Chuyên viên Kinh doanh & Sales Leader | Portfolio chuyên nghiệp">
+  <title>Hoàng Ngọc Thảo | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Particle Background -->
+<canvas id="particleCanvas"></canvas>
+
+<!-- Background Animation -->
+<div class="bg-animation">
+  <div class="bg-orb"></div>
+  <div class="bg-orb"></div>
+  <div class="bg-orb"></div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">HNT.</div>
+  <button class="nav-toggle" aria-label="Menu">☰</button>
+  <ul class="nav-links">
+    <li><a href="#hero" class="active">Trang chủ</a></li>
+    <li><a href="#about">Giới thiệu</a></li>
+    <li><a href="#achievements">Thành tích</a></li>
+    <li><a href="#experience">Kinh nghiệm</a></li>
+    <li><a href="#education">Học vấn</a></li>
+    <li><a href="#activities">Hoạt động</a></li>
+    <li><a href="#contact">Liên hệ</a></li>
+  </ul>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-greeting">Xin chào, tôi là</div>
+      <h1 class="hero-name">Hoàng Ngọc <span>Thảo</span></h1>
+      <p class="hero-title">Sales Leader & Chuyên viên Kinh doanh</p>
+      <p class="hero-desc">Với hơn 3 năm kinh nghiệm trong lĩnh vực kinh doanh, từ giáo dục đến tài chính, tôi đã chứng minh năng lực lãnh đạo xuất sắc qua vị trí Leader Sales và đạt Top 1 nhân viên xuất sắc tại IECC. Đam mê xây dựng đội ngũ và phát triển doanh số bền vững.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Liên hệ ngay</a>
+        <a href="#experience" class="btn btn-outline"><i class="fas fa-briefcase"></i> Xem kinh nghiệm</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num" data-count="3" data-suffix="+">0</div>
+          <div class="stat-label">Năm kinh nghiệm</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-count="5" data-suffix="">0</div>
+          <div class="stat-label">Công ty đã làm việc</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-count="2" data-suffix="">0</div>
+          <div class="stat-label">Giải thưởng nổi bật</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo">
+        <img src="avatar.jpg" alt="Hoàng Ngọc Thảo" onerror="this.src='https://ui-avatars.com/api/?name=Ngoc+Thao&size=340&background=8b5cf6&color=fff&bold=true&font-size=0.4'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section" id="about">
+  <div class="section-header fade-in">
+    <span class="section-label">Giới thiệu</span>
+    <h2 class="section-title">Về <span>Tôi</span></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-card fade-in">
+      <div class="about-card-icon">🎯</div>
+      <h3>Mục tiêu nghề nghiệp</h3>
+      <p>Phát triển sự nghiệp trong lĩnh vực kinh doanh & sales, hướng tới vị trí quản lý cấp cao. Ứng dụng kinh nghiệm lãnh đạo đội nhóm và kỹ năng kinh doanh để tạo ra giá trị bền vững.</p>
+    </div>
+    <div class="about-card fade-in">
+      <div class="about-card-icon">💡</div>
+      <h3>Thế mạnh</h3>
+      <p>Khả năng lãnh đạo đội nhóm xuất sắc, tư vấn chuyên sâu theo nhu cầu khách hàng, và xây dựng chiến lược kinh doanh hiệu quả. Luôn chủ động và nhiệt huyết trong công việc.</p>
+    </div>
+    <div class="about-card fade-in">
+      <div class="about-card-icon">📊</div>
+      <h3>Đa dạng kinh nghiệm</h3>
+      <p>Từ giáo dục (IECC, EDTECH), tài chính (Shinhan Finance), thương mại (Tiến Phát) đến bán lẻ (LEO Store) — kinh nghiệm đa ngành giúp tôi linh hoạt và thích ứng nhanh.</p>
+    </div>
+    <div class="about-card fade-in">
+      <div class="about-card-icon">🤝</div>
+      <h3>Chăm sóc khách hàng</h3>
+      <p>Tận tâm trong việc tư vấn, chăm sóc và duy trì mối quan hệ khách hàng. Có kinh nghiệm trong tuyển sinh, bán hàng online/offline, livestream và phát triển kênh bán hàng.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ACHIEVEMENTS ========== -->
+<section class="section" id="achievements">
+  <div class="section-header fade-in">
+    <span class="section-label">Vinh danh</span>
+    <h2 class="section-title">Thành tích <span>Nổi bật</span></h2>
+  </div>
+  <div class="achievements-grid">
+    <div class="achievement-card gold fade-in">
+      <div class="achievement-icon">🏆</div>
+      <div class="achievement-rank">TOP 1</div>
+      <h3>Nhân viên xuất sắc nhất</h3>
+      <p>Năm 2025 tại IECC</p>
+      <div class="achievement-glow"></div>
+    </div>
+    <div class="achievement-card silver fade-in">
+      <div class="achievement-icon">🥇</div>
+      <div class="achievement-rank">TOP 8</div>
+      <h3>Nhân viên xuất sắc</h3>
+      <p>Năm 2024 tại IECC</p>
+      <div class="achievement-glow"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPERIENCE ========== -->
+<section class="section" id="experience">
+  <div class="section-header fade-in">
+    <span class="section-label">Hành trình</span>
+    <h2 class="section-title">Kinh nghiệm <span>Làm việc</span></h2>
+  </div>
+  <div class="timeline">
+    <!-- Job 1 -->
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <div class="timeline-role">Leader Sales</div>
+          <div class="timeline-date">T6/2024 - T4/2025</div>
+        </div>
+        <div class="timeline-company">Công ty CP Phát triển Giáo dục IECC</div>
+        <ul class="timeline-desc">
+          <li>Tìm hiểu, nghiên cứu về khoa học, phương pháp phát triển tư duy não bộ... nhằm tư vấn theo nhu cầu của khách hàng</li>
+          <li>Tuyển sinh trực tiếp tại trung tâm, quản lí, vận hành trung tâm, sắp xếp lớp học và ca dạy, quản lí danh sách học sinh...</li>
+          <li>Thực hiện các công việc khác theo chỉ đạo của giám đốc trung tâm</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Job 2 -->
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <div class="timeline-role">Sales</div>
+          <div class="timeline-date">T3/2024 - T5/2024</div>
+        </div>
+        <div class="timeline-company">Công ty Cổ phần VH EDTECH</div>
+        <ul class="timeline-desc">
+          <li>Tìm hiểu, nghiên cứu về khoa học, kì thi THPT... nhằm tư vấn theo nhu cầu của khách hàng</li>
+          <li>Tuyển sinh, liên hệ sở học tập, chăm sóc khách hàng sau mua, lập danh sách khách hàng...</li>
+          <li>Thực hiện các công việc khác theo chỉ đạo của teamlead</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Job 3 -->
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <div class="timeline-role">Nhân viên Kinh doanh</div>
+          <div class="timeline-date">T1/2023 - T2/2024</div>
+        </div>
+        <div class="timeline-company">Shinhan Finance</div>
+        <ul class="timeline-desc">
+          <li>Tìm kiếm và tư vấn làm hồ sơ tín chấp cho khách hàng thông qua data công ty cung cấp, spam zalo, chạy landing, web sales...</li>
+          <li>Tiếp nhận, hoàn thành hồ sơ vay, hướng dẫn thủ tục giải ngân cho khách hàng, chăm sóc khách hàng sau khi hoàn thành gói vay</li>
+          <li>Thực hiện các công việc khác theo chỉ đạo của teamlead</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Job 4 -->
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <div class="timeline-role">Nhân viên Kinh doanh</div>
+          <div class="timeline-date">T8/2022 - T12/2022</div>
+        </div>
+        <div class="timeline-company">Công ty TNHH Thương Mại và Sản Xuất Tiến Phát</div>
+        <ul class="timeline-desc">
+          <li>Nghiên cứu, tìm hiểu về ưu nhược điểm của sản phẩm nhằm tiếp cận nhu cầu và tư vấn cho khách hàng</li>
+          <li>Lên kế hoạch và mục tiêu cho hoạt động bán hàng</li>
+          <li>Tìm kiếm khách hàng tiềm năng, duy trì và phát triển mối quan hệ, chăm sóc khách hàng theo các quy định và chính sách của công ty</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Job 5 -->
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <div class="timeline-role">Leader Team Bear.Sneaker</div>
+          <div class="timeline-date">T2/2022 - T6/2022</div>
+        </div>
+        <div class="timeline-company">LEO Store</div>
+        <ul class="timeline-desc">
+          <li>Tìm hiểu, nghiên cứu về sản phẩm của store mình và các bên đối thủ</li>
+          <li>Chụp ảnh sản phẩm, viết content, đăng bài trên page, livestream bán hàng, liên hệ Kols nhằm quảng bá sản phẩm, check page, chốt sales</li>
+          <li>Quản lý team, lập kế hoạch công việc, lập kế hoạch mục tiêu kinh doanh trong tháng, lập kế hoạch phát triển kênh bán hàng</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section class="section" id="skills">
+  <div class="section-header fade-in">
+    <span class="section-label">Năng lực</span>
+    <h2 class="section-title">Kỹ năng <span>Chuyên môn</span></h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-category fade-in">
+      <div class="skill-cat-title"><span class="skill-cat-icon">💼</span> Kỹ năng kinh doanh</div>
+      <div class="skill-items">
+        <span class="skill-tag">Tư vấn bán hàng</span>
+        <span class="skill-tag">Quản lý đội nhóm</span>
+        <span class="skill-tag">Chăm sóc khách hàng</span>
+        <span class="skill-tag">Lập kế hoạch kinh doanh</span>
+        <span class="skill-tag">Phát triển kênh bán hàng</span>
+        <span class="skill-tag">Tuyển sinh & Marketing</span>
+      </div>
+    </div>
+    <div class="skill-category fade-in">
+      <div class="skill-cat-title"><span class="skill-cat-icon">🛠️</span> Công cụ & Digital</div>
+      <div class="skill-items">
+        <span class="skill-tag">Livestream bán hàng</span>
+        <span class="skill-tag">Content Creation</span>
+        <span class="skill-tag">Social Media Marketing</span>
+        <span class="skill-tag">Zalo Marketing</span>
+        <span class="skill-tag">Landing Page</span>
+        <span class="skill-tag">KOL Management</span>
+      </div>
+    </div>
+    <div class="skill-category fade-in">
+      <div class="skill-cat-title"><span class="skill-cat-icon">🗣️</span> Kỹ năng mềm</div>
+      <div class="skill-items">
+        <span class="skill-tag">Giao tiếp & Đàm phán</span>
+        <span class="skill-tag">Lãnh đạo đội nhóm</span>
+        <span class="skill-tag">Quản lý thời gian</span>
+        <span class="skill-tag">Teamwork</span>
+        <span class="skill-tag">Giải quyết vấn đề</span>
+        <span class="skill-tag">Chịu áp lực cao</span>
+      </div>
+    </div>
+    <div class="skill-category fade-in">
+      <div class="skill-cat-title"><span class="skill-cat-icon">🌐</span> Ngôn ngữ</div>
+      <div class="skill-items">
+        <span class="skill-tag">Tiếng Việt (Bản ngữ)</span>
+        <span class="skill-tag">Tiếng Anh (Cơ bản)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EDUCATION ========== -->
+<section class="section" id="education">
+  <div class="section-header fade-in">
+    <span class="section-label">Học vấn</span>
+    <h2 class="section-title">Trình độ <span>Học vấn</span></h2>
+  </div>
+  <div class="edu-card fade-in">
+    <div class="edu-icon">🎓</div>
+    <div class="edu-info">
+      <h3>Quản Trị Kinh Doanh</h3>
+      <div class="edu-school">Học Viện Chính Sách và Phát Triển</div>
+      <div class="edu-major">Chuyên ngành: Quản trị Marketing</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ACTIVITIES ========== -->
+<section class="section" id="activities">
+  <div class="section-header fade-in">
+    <span class="section-label">Ngoại khóa</span>
+    <h2 class="section-title">Hoạt động <span>Tình nguyện</span></h2>
+  </div>
+  <div class="activities-grid">
+    <div class="activity-card fade-in">
+      <h3>🎵 CLB AIC - APD Instruments Club</h3>
+      <div class="activity-org">Thành viên CLB Nhạc cụ</div>
+      <ul>
+        <li>Tham gia hoạt động giao lưu âm nhạc và biểu diễn</li>
+        <li>Rèn luyện kỹ năng teamwork và phát triển đam mê nghệ thuật</li>
+      </ul>
+    </div>
+    <div class="activity-card fade-in">
+      <h3>💚 CLB AVSC - Sinh viên tình nguyện APD</h3>
+      <div class="activity-org">Câu lạc bộ Sinh viên tình nguyện</div>
+      <ul>
+        <li>Tham gia các hoạt động tình nguyện vì cộng đồng</li>
+        <li>Phát triển kỹ năng lãnh đạo và tinh thần trách nhiệm xã hội</li>
+      </ul>
+    </div>
+    <div class="activity-card fade-in">
+      <h3>🌅 BTC The Morning Sun</h3>
+      <div class="activity-org">Ban Tổ chức sự kiện (2018 - 2020)</div>
+      <ul>
+        <li>Tham gia tổ chức các sự kiện và chương trình cộng đồng</li>
+        <li>Rèn luyện kỹ năng tổ chức sự kiện, giao tiếp và kết nối</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section" id="contact">
+  <div class="section-header fade-in">
+    <span class="section-label">Kết nối</span>
+    <h2 class="section-title">Liên hệ <span>Với tôi</span></h2>
+  </div>
+  <div class="contact-grid">
+    <a href="tel:0977192405" class="contact-card fade-in">
+      <div class="contact-icon"><i class="fas fa-phone"></i></div>
+      <div>
+        <h4>Điện thoại</h4>
+        <p>0977 192 405</p>
+      </div>
+    </a>
+    <a href="mailto:Hoangthao16071802@gmail.com" class="contact-card fade-in">
+      <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+      <div>
+        <h4>Email</h4>
+        <p>Hoangthao16071802@gmail.com</p>
+      </div>
+    </a>
+    <div class="contact-card fade-in">
+      <div class="contact-icon"><i class="fas fa-birthday-cake"></i></div>
+      <div>
+        <h4>Ngày sinh</h4>
+        <p>16/07/2001</p>
+      </div>
+    </div>
+    <div class="contact-card fade-in">
+      <div class="contact-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div>
+        <h4>Chuyên ngành</h4>
+        <p>Quản trị Marketing</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>© 2025 Thiết kế bởi <span>Hoàng Ngọc Thảo</span> — Tất cả quyền được bảo lưu.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
